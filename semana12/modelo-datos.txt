@@ -1,0 +1,15 @@
+Causa
+id
+titulo
+descripcion
+fecha
+
+Apoyo
+id
+causa_id
+nombre
+fecha
+
+Explicación:
+- Causa: almacena la información de la petición o causa comunitaria, incluyendo su identificador único, título, descripción y fecha de creación.
+- Apoyo: guarda cada firma o apoyo recibido para una causa, relacionándolo con la causa mediante causa_id, y registra el nombre de la persona y la fecha del apoyo.

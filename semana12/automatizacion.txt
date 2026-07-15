@@ -1,0 +1,8 @@
+Evento: nueva causa registrada
+Mensaje: “Nueva causa creada en la plataforma. Revisar la solicitud y activar la campaña de apoyo.”
+Información que no debe enviarse: cédulas, teléfonos, direcciones, comentarios sensibles o datos personales.
+
+Alternativa con Telegram:
+Evento: cuando una causa alcanza un número de apoyos predefinido
+Mensaje: “La causa ha recibido nuevos apoyos y está lista para generar el documento formal.”
+Información que no debe enviarse: datos personales de los firmantes, números de identificación o información confidencial.
